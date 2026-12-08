@@ -2,15 +2,15 @@
     <head>
         <title>Smiley Face</title>
     </head>
-    <body bgcolor="black">
-        <center style="color:white"> M.K. JEEVITH -26018300</center>
+    <body bgcolor="white">
         <center>
             <canvas id="smileyCanvas" width="450" height="400"></canvas>
             <script>
                 const canvas = document.getElementById('smileyCanvas');
                 const ctx = canvas.getContext('2d');
+                ctx.fillText("M.K. JEEVITH - 26018300", 140, 50);
                 ctx.beginPath();
-                ctx.arc(200, 250, 140, 0, Math.PI * 2);
+                ctx.arc(200, 250, 130, 0, Math.PI * 2);
                 ctx.fillStyle = 'gold';
                 ctx.fill();
                 ctx.lineWidth = 6;
