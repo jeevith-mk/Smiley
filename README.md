@@ -49,7 +49,7 @@ Validate the HTML and CSS code and execute the web application in Localhost.
                 ctx.arc(250, 155, 15, 0, Math.PI * 2);
                 ctx.fill();
                 ctx.beginPath();
-                ctx.arc(205, 250, 45, 0.15 * Math.PI, 0.85 * Math.PI);
+                ctx.arc(205, 220, 60,0,  Math.PI);
                 ctx.lineWidth = 6;
                 ctx.strokeStyle = 'white';
                 ctx.stroke();
