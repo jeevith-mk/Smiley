@@ -51,14 +51,12 @@ Validate the HTML and CSS code and execute the web application in Localhost.
                 ctx.beginPath();
                 ctx.arc(205, 250, 45, 0.15 * Math.PI, 0.85 * Math.PI);
                 ctx.lineWidth = 6;
-                ctx.lineCap = 'round';
                 ctx.strokeStyle = 'white';
                 ctx.stroke();
             </script>
         </center>
     </body>
 </html>
-
 
 ```
 ## OUTPUT
